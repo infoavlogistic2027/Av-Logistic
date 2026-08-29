@@ -1,0 +1,1 @@
+Upload index.html, av-logo.png and hero-truck.jpg to your hosting public_html folder. The quote form sends details to WhatsApp 8797653345.
